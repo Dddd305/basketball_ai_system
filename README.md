@@ -2,7 +2,7 @@
 
 Full-stack web application (PWA) for preventing non-contact basketball injuries, tracking basketball shoe cushioning degradation, and generating adaptive position-specific workouts.
 
-**Live Demo:** [https://basketball-ai-system.vercel.app/]
+**Live Demo:** https://basketball-ai-system.vercel.app/
 
 ## Key Features
 - **Cumulative Fatigue Prediction (LSTM):** Recurrent neural network trained on 7-day telemetry windows (sleep duration, sRPE workload, session duration) to estimate injury/overtraining risk.
