@@ -17,6 +17,9 @@ Full-stack web application (PWA) for preventing non-contact basketball injuries,
 - **Frontend:** Vue.js 3, Pinia, Vue Router, Vite PWA
 
 ## Project Structure
+
+```text
+basketball_ai_system/
 ├── train_lstm.py            # Synthetic dataset generation & LSTM model training
 ├── basketball_lstm.keras    # Trained LSTM model weights
 ├── scaler.pkl               # Fitted MinMaxScaler for telemetry normalization
@@ -25,3 +28,4 @@ Full-stack web application (PWA) for preventing non-contact basketball injuries,
 ├── schemas.py               # Pydantic validation schemas
 ├── database.py              # PostgreSQL connection & pooling setup
 └── frontend/                # Vue.js 3 Progressive Web App
+```
